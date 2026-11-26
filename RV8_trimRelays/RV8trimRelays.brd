@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE eagle SYSTEM "eagle.dtd">
-<eagle version="6.4">
+<eagle version="9.6.2">
 <drawing>
 <settings>
 <setting alwaysvectorfont="no"/>
+<setting keepoldvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
 <grid distance="0.05" unitdist="inch" unit="inch" style="lines" multiple="1" display="yes" altdistance="0.025" altunitdist="inch" altunit="inch"/>
@@ -52,9 +53,9 @@
 <layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
 <layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
 <layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
-<layer number="88" name="SimResults" color="9" fill="1" visible="no" active="yes"/>
-<layer number="89" name="SimProbes" color="9" fill="1" visible="no" active="yes"/>
-<layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
+<layer number="88" name="SimResults" color="9" fill="1" visible="no" active="no"/>
+<layer number="89" name="SimProbes" color="9" fill="1" visible="no" active="no"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="no" active="no"/>
 <layer number="91" name="Nets" color="2" fill="1" visible="no" active="no"/>
 <layer number="92" name="Busses" color="1" fill="1" visible="no" active="no"/>
 <layer number="93" name="Pins" color="2" fill="1" visible="no" active="no"/>
@@ -555,16 +556,23 @@ design rules under a new name.</description>
 <param name="slThermalsForVias" value="0"/>
 <param name="dpMaxLengthDifference" value="10mm"/>
 <param name="dpGapFactor" value="2.5"/>
-<param name="checkGrid" value="0"/>
 <param name="checkAngle" value="0"/>
 <param name="checkFont" value="1"/>
 <param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
 <param name="useDiameter" value="13"/>
 <param name="maxErrors" value="50"/>
 </designrules>
 <autorouter>
 <pass name="Default">
 <param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
 <param name="tpViaShape" value="round"/>
 <param name="PrefDir.1" value="|"/>
 <param name="PrefDir.2" value="0"/>
@@ -656,52 +664,126 @@ design rules under a new name.</description>
 </pass>
 </autorouter>
 <elements>
-<element name="K1" library="relay" package="351" value="351" x="59.69" y="17.78" rot="R90">
-<attribute name="OC_NEWARK" value="unknown" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="MPN" value="" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
+<element name="K1" library="relay" package="351" value="351" x="59.69" y="17.78" smashed="yes" rot="R90">
 <attribute name="MF" value="" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="64.77" y="35.56" size="1.778" layer="25" ratio="10" rot="R180"/>
 <attribute name="OC_FARNELL" value="unknown" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="OC_NEWARK" value="unknown" x="66.04" y="49.53" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="60.579" y="19.05" size="1.778" layer="27" ratio="10" rot="R90"/>
 </element>
-<element name="K2" library="relay" package="351" value="351" x="48.26" y="17.78" rot="R90">
-<attribute name="OC_NEWARK" value="unknown" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="MPN" value="" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<element name="K2" library="relay" package="351" value="351" x="48.26" y="17.78" smashed="yes" rot="R90">
 <attribute name="MF" value="" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="53.34" y="35.56" size="1.778" layer="25" ratio="10" rot="R180"/>
 <attribute name="OC_FARNELL" value="unknown" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="OC_NEWARK" value="unknown" x="48.26" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="49.149" y="19.05" size="1.778" layer="27" ratio="10" rot="R90"/>
 </element>
-<element name="D2" library="diode" package="DO35-7" value="1N4148DO35-7" x="48.26" y="10.16" rot="R180"/>
-<element name="D1" library="diode" package="DO35-7" value="1N4148DO35-7" x="59.69" y="10.16" rot="R180"/>
-<element name="K3" library="relay" package="351" value="351" x="30.48" y="17.78" rot="R90">
-<attribute name="OC_NEWARK" value="unknown" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="MPN" value="" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<element name="D2" library="diode" package="DO35-7" value="1N4148DO35-7" x="48.26" y="10.16" smashed="yes" rot="R180">
+<attribute name="NAME" x="50.546" y="8.89" size="1.27" layer="25" ratio="10" rot="R180"/>
+<attribute name="VALUE" x="50.546" y="12.827" size="1.27" layer="27" ratio="10" rot="R180"/>
+</element>
+<element name="D1" library="diode" package="DO35-7" value="1N4148DO35-7" x="59.69" y="10.16" smashed="yes" rot="R180">
+<attribute name="NAME" x="61.976" y="8.89" size="1.27" layer="25" ratio="10" rot="R180"/>
+<attribute name="VALUE" x="61.976" y="12.827" size="1.27" layer="27" ratio="10" rot="R180"/>
+</element>
+<element name="K3" library="relay" package="351" value="351" x="30.48" y="17.78" smashed="yes" rot="R90">
 <attribute name="MF" value="" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="35.56" y="35.56" size="1.778" layer="25" ratio="10" rot="R180"/>
 <attribute name="OC_FARNELL" value="unknown" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="OC_NEWARK" value="unknown" x="30.48" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="31.369" y="19.05" size="1.778" layer="27" ratio="10" rot="R90"/>
 </element>
-<element name="K4" library="relay" package="351" value="351" x="19.05" y="17.78" rot="R90">
-<attribute name="OC_NEWARK" value="unknown" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
-<attribute name="MPN" value="" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<element name="K4" library="relay" package="351" value="351" x="19.05" y="17.78" smashed="yes" rot="R90">
 <attribute name="MF" value="" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="24.13" y="35.56" size="1.778" layer="25" ratio="10" rot="R180"/>
 <attribute name="OC_FARNELL" value="unknown" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="OC_NEWARK" value="unknown" x="19.05" y="17.78" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="19.939" y="19.05" size="1.778" layer="27" ratio="10" rot="R90"/>
 </element>
-<element name="D4" library="diode" package="DO35-7" value="1N4148DO35-7" x="19.05" y="10.16" rot="R180"/>
-<element name="D3" library="diode" package="DO35-7" value="1N4148DO35-7" x="30.48" y="10.16" rot="R180"/>
-<element name="VCC_SERVO" library="wirepad" package="2,15/1,0" value="" x="10.16" y="34.29"/>
-<element name="UP" library="wirepad" package="2,15/1,0" value="" x="55.88" y="6.35"/>
-<element name="VCC_RELAIS" library="wirepad" package="2,15/1,0" value="" x="10.16" y="16.51"/>
-<element name="DOWN" library="wirepad" package="2,15/1,0" value="" x="44.45" y="6.35"/>
-<element name="GND" library="wirepad" package="2,15/1,0" value="" x="10.16" y="29.21"/>
-<element name="LEFT" library="wirepad" package="2,15/1,0" value="" x="26.67" y="6.35"/>
-<element name="RIGHT" library="wirepad" package="2,15/1,0" value="" x="15.24" y="6.35"/>
-<element name="M1" library="wirepad" package="2,15/1,0" value="" x="67.31" y="19.05"/>
-<element name="M2" library="wirepad" package="2,15/1,0" value="" x="39.37" y="19.05"/>
-<element name="M3" library="wirepad" package="2,15/1,0" value="" x="39.37" y="24.13"/>
-<element name="M4" library="wirepad" package="2,15/1,0" value="" x="10.16" y="24.13"/>
-<element name="CON5" library="connect" package="D-09F" value="" x="15.24" y="-30.48"/>
-<element name="CON1" library="connect" package="D-15F" value="" x="20.32" y="-46.99"/>
-<element name="CON2" library="connect" package="D-09F" value="" x="15.24" y="-63.5"/>
-<element name="CON3" library="connect" package="D-09F" value="" x="15.24" y="-80.01"/>
-<element name="PTT_COPILOT" library="wirepad" package="2,15/1,0" value="" x="2.54" y="-90.17"/>
-<element name="PTT_COPILOT_GND" library="wirepad" package="2,15/1,0" value="" x="2.54" y="-95.25"/>
-<element name="CON4" library="connect" package="D-09F" value="" x="15.24" y="-123.19"/>
+<element name="D4" library="diode" package="DO35-7" value="1N4148DO35-7" x="19.05" y="10.16" smashed="yes" rot="R180">
+<attribute name="NAME" x="21.336" y="8.89" size="1.27" layer="25" ratio="10" rot="R180"/>
+<attribute name="VALUE" x="21.336" y="12.827" size="1.27" layer="27" ratio="10" rot="R180"/>
+</element>
+<element name="D3" library="diode" package="DO35-7" value="1N4148DO35-7" x="30.48" y="10.16" smashed="yes" rot="R180">
+<attribute name="NAME" x="32.766" y="8.89" size="1.27" layer="25" ratio="10" rot="R180"/>
+<attribute name="VALUE" x="32.766" y="12.827" size="1.27" layer="27" ratio="10" rot="R180"/>
+</element>
+<element name="VCC_SERVO" library="wirepad" package="2,15/1,0" value="" x="10.16" y="34.29" smashed="yes">
+<attribute name="NAME" x="9.017" y="35.687" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="10.16" y="35.29" size="0.0254" layer="27"/>
+</element>
+<element name="UP" library="wirepad" package="2,15/1,0" value="" x="55.88" y="6.35" smashed="yes">
+<attribute name="NAME" x="54.737" y="7.747" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="55.88" y="7.35" size="0.0254" layer="27"/>
+</element>
+<element name="VCC_RELAIS" library="wirepad" package="2,15/1,0" value="" x="10.16" y="16.51" smashed="yes">
+<attribute name="NAME" x="9.017" y="17.907" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="10.16" y="17.51" size="0.0254" layer="27"/>
+</element>
+<element name="DOWN" library="wirepad" package="2,15/1,0" value="" x="44.45" y="6.35" smashed="yes">
+<attribute name="NAME" x="43.307" y="7.747" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="44.45" y="7.35" size="0.0254" layer="27"/>
+</element>
+<element name="VEE_SERVO" library="wirepad" package="2,15/1,0" value="" x="10.16" y="29.21" smashed="yes">
+<attribute name="NAME" x="9.017" y="30.607" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="10.16" y="30.21" size="0.0254" layer="27"/>
+</element>
+<element name="LEFT" library="wirepad" package="2,15/1,0" value="" x="26.67" y="6.35" smashed="yes">
+<attribute name="NAME" x="25.527" y="7.747" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="26.67" y="7.35" size="0.0254" layer="27"/>
+</element>
+<element name="RIGHT" library="wirepad" package="2,15/1,0" value="" x="15.24" y="6.35" smashed="yes">
+<attribute name="NAME" x="14.097" y="7.747" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="15.24" y="7.35" size="0.0254" layer="27"/>
+</element>
+<element name="M1" library="wirepad" package="2,15/1,0" value="" x="67.31" y="19.05" smashed="yes">
+<attribute name="NAME" x="66.167" y="20.447" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="67.31" y="20.05" size="0.0254" layer="27"/>
+</element>
+<element name="M2" library="wirepad" package="2,15/1,0" value="" x="39.37" y="19.05" smashed="yes">
+<attribute name="NAME" x="38.227" y="20.447" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="39.37" y="20.05" size="0.0254" layer="27"/>
+</element>
+<element name="M3" library="wirepad" package="2,15/1,0" value="" x="39.37" y="24.13" smashed="yes">
+<attribute name="NAME" x="38.227" y="25.527" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="39.37" y="25.13" size="0.0254" layer="27"/>
+</element>
+<element name="M4" library="wirepad" package="2,15/1,0" value="" x="10.16" y="24.13" smashed="yes">
+<attribute name="NAME" x="9.017" y="25.527" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="10.16" y="25.13" size="0.0254" layer="27"/>
+</element>
+<element name="CON5" library="connect" package="D-09F" value="" x="15.24" y="-30.48" smashed="yes">
+<attribute name="NAME" x="13.335" y="-22.86" size="1.778" layer="25"/>
+<attribute name="VALUE" x="13.335" y="-39.37" size="1.778" layer="27"/>
+</element>
+<element name="CON1" library="connect" package="D-15F" value="" x="20.32" y="-46.99" smashed="yes">
+<attribute name="NAME" x="18.415" y="-39.37" size="1.778" layer="25"/>
+<attribute name="VALUE" x="18.415" y="-55.88" size="1.778" layer="27"/>
+</element>
+<element name="CON2" library="connect" package="D-09F" value="" x="15.24" y="-63.5" smashed="yes">
+<attribute name="NAME" x="13.335" y="-55.88" size="1.778" layer="25"/>
+<attribute name="VALUE" x="13.335" y="-72.39" size="1.778" layer="27"/>
+</element>
+<element name="CON3" library="connect" package="D-09F" value="" x="15.24" y="-80.01" smashed="yes">
+<attribute name="NAME" x="13.335" y="-72.39" size="1.778" layer="25"/>
+<attribute name="VALUE" x="13.335" y="-88.9" size="1.778" layer="27"/>
+</element>
+<element name="PTT_COPILOT" library="wirepad" package="2,15/1,0" value="" x="2.54" y="-90.17" smashed="yes">
+<attribute name="NAME" x="1.397" y="-88.773" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="2.54" y="-89.17" size="0.0254" layer="27"/>
+</element>
+<element name="PTT_COPILOT_GND" library="wirepad" package="2,15/1,0" value="" x="2.54" y="-95.25" smashed="yes">
+<attribute name="NAME" x="1.397" y="-93.853" size="1.27" layer="25" ratio="10"/>
+<attribute name="VALUE" x="2.54" y="-94.25" size="0.0254" layer="27"/>
+</element>
+<element name="CON4" library="connect" package="D-09F" value="" x="15.24" y="-123.19" smashed="yes">
+<attribute name="NAME" x="13.335" y="-115.57" size="1.778" layer="25"/>
+<attribute name="VALUE" x="13.335" y="-132.08" size="1.778" layer="27"/>
+</element>
 </elements>
 <signals>
 <signal name="N$2">
@@ -732,7 +814,7 @@ design rules under a new name.</description>
 <contactref element="K2" pad="O1"/>
 <contactref element="K3" pad="O1"/>
 <contactref element="K4" pad="O1"/>
-<contactref element="GND" pad="1"/>
+<contactref element="VEE_SERVO" pad="1"/>
 <wire x1="10.16" y1="29.21" x2="22.86" y2="29.21" width="0.8128" layer="16"/>
 <wire x1="22.86" y1="29.21" x2="34.29" y2="29.21" width="0.8128" layer="16"/>
 <wire x1="34.29" y1="29.21" x2="52.07" y2="29.21" width="0.8128" layer="16"/>
@@ -840,19 +922,41 @@ design rules under a new name.</description>
 <contactref element="CON1" pad="7"/>
 <contactref element="PTT_COPILOT_GND" pad="1"/>
 <contactref element="CON2" pad="9"/>
-<wire x1="11.049" y1="-64.897" x2="2.54" y2="-95.25" width="0" layer="19" extent="1-1"/>
-<wire x1="11.938" y1="-48.387" x2="11.049" y2="-64.897" width="0" layer="19" extent="1-1"/>
-<wire x1="13.335" y1="-45.593" x2="11.938" y2="-48.387" width="0" layer="19" extent="1-1"/>
+<wire x1="13.335" y1="-45.593" x2="13.335" y2="-46.99" width="0.254" layer="1"/>
+<wire x1="13.335" y1="-46.99" x2="11.938" y2="-48.387" width="0.254" layer="1"/>
+<wire x1="11.938" y1="-48.387" x2="11.049" y2="-49.276" width="0.254" layer="1"/>
+<wire x1="11.049" y1="-49.276" x2="11.049" y2="-64.897" width="0.254" layer="1"/>
+<wire x1="11.049" y1="-64.897" x2="4.826" y2="-71.12" width="0.254" layer="1"/>
+<wire x1="4.826" y1="-71.12" x2="-3.81" y2="-71.12" width="0.254" layer="1"/>
+<wire x1="-3.81" y1="-71.12" x2="-3.81" y2="-95.25" width="0.254" layer="1"/>
+<wire x1="-3.81" y1="-95.25" x2="2.54" y2="-95.25" width="0.254" layer="1"/>
 </signal>
 <signal name="PTT_COPILOT">
 <contactref element="CON1" pad="5"/>
 <contactref element="PTT_COPILOT" pad="1"/>
-<wire x1="18.923" y1="-45.593" x2="2.54" y2="-90.17" width="0" layer="19" extent="1-1"/>
+<wire x1="18.6436" y1="-48.84993125" x2="16.51" y2="-50.98353125" width="0.254" layer="1"/>
+<wire x1="18.923" y1="-45.593" x2="18.6436" y2="-45.8724" width="0.254" layer="1"/>
+<wire x1="18.6436" y1="-45.8724" x2="18.6436" y2="-48.84993125" width="0.254" layer="1"/>
+<wire x1="9.9314" y1="-82.7786" x2="2.54" y2="-90.17" width="0.254" layer="1"/>
+<wire x1="16.51" y1="-63.44346875" x2="15.5194" y2="-64.43406875" width="0.254" layer="1"/>
+<wire x1="9.9314" y1="-80.94406875" x2="9.9314" y2="-82.7786" width="0.254" layer="1"/>
+<wire x1="15.5194" y1="-64.43406875" x2="15.5194" y2="-73.95906875" width="0.254" layer="1"/>
+<wire x1="15.5194" y1="-73.95906875" x2="11.3284" y2="-78.15006875" width="0.254" layer="1"/>
+<wire x1="11.3284" y1="-78.15006875" x2="11.3284" y2="-79.54706875" width="0.254" layer="1"/>
+<wire x1="11.3284" y1="-79.54706875" x2="9.9314" y2="-80.94406875" width="0.254" layer="1"/>
+<wire x1="16.51" y1="-50.98353125" x2="16.51" y2="-63.44346875" width="0.254" layer="1"/>
 </signal>
 <signal name="PTT_PILOT">
 <contactref element="CON1" pad="1"/>
 <contactref element="CON2" pad="1"/>
-<wire x1="30.099" y1="-45.593" x2="20.828" y2="-62.103" width="0" layer="19" extent="1-1"/>
+<wire x1="30.099" y1="-45.593" x2="28.702" y2="-46.99" width="0.254" layer="1"/>
+<wire x1="28.702" y1="-46.99" x2="27.94" y2="-46.99" width="0.254" layer="1"/>
+<wire x1="27.0256" y1="-48.84993125" x2="26.67" y2="-49.20553125" width="0.254" layer="1"/>
+<wire x1="26.67" y1="-49.20553125" x2="26.67" y2="-59.69" width="0.254" layer="1"/>
+<wire x1="27.94" y1="-46.99" x2="27.0256" y2="-47.9044" width="0.254" layer="1"/>
+<wire x1="27.0256" y1="-47.9044" x2="27.0256" y2="-48.84993125" width="0.254" layer="1"/>
+<wire x1="26.67" y1="-59.69" x2="24.257" y2="-62.103" width="0.254" layer="1"/>
+<wire x1="24.257" y1="-62.103" x2="20.828" y2="-62.103" width="0.254" layer="1"/>
 </signal>
 <signal name="FREQ_SEL">
 <contactref element="CON2" pad="2"/>
@@ -860,32 +964,62 @@ design rules under a new name.</description>
 <signal name="N$18">
 <contactref element="CON1" pad="9"/>
 <contactref element="CON3" pad="7"/>
-<wire x1="28.702" y1="-48.387" x2="16.637" y2="-81.407" width="0" layer="19" extent="1-1"/>
+<wire x1="28.702" y1="-48.387" x2="28.702" y2="-60.24395" width="0.254" layer="1"/>
+<wire x1="28.702" y1="-60.24395" x2="30.6324" y2="-62.17435" width="0.254" layer="1"/>
+<wire x1="30.6324" y1="-62.17435" x2="30.6324" y2="-68.4276" width="0.254" layer="1"/>
+<wire x1="24.13" y1="-74.93" x2="24.13" y2="-87.63" width="0.254" layer="1"/>
+<wire x1="24.13" y1="-87.63" x2="17.78" y2="-87.63" width="0.254" layer="1"/>
+<wire x1="17.78" y1="-87.63" x2="16.51" y2="-86.36" width="0.254" layer="1"/>
+<wire x1="16.51" y1="-81.534" x2="16.637" y2="-81.407" width="0.254" layer="1"/>
+<wire x1="30.6324" y1="-68.4276" x2="24.13" y2="-74.93" width="0.254" layer="1"/>
+<wire x1="16.51" y1="-86.36" x2="16.51" y2="-81.534" width="0.254" layer="1"/>
 </signal>
 <signal name="N$19">
 <contactref element="CON1" pad="10"/>
 <contactref element="CON3" pad="8"/>
-<wire x1="25.908" y1="-48.387" x2="13.843" y2="-81.407" width="0" layer="19" extent="1-1"/>
+<wire x1="25.908" y1="-48.387" x2="24.13" y2="-50.165" width="0.254" layer="1"/>
+<wire x1="19.7104" y1="-61.64006875" x2="19.7104" y2="-62.56593125" width="0.254" layer="1"/>
+<wire x1="16.3576" y1="-79.07593125" x2="15.70293125" y2="-79.7306" width="0.254" layer="1"/>
+<wire x1="15.70293125" y1="-79.7306" x2="15.5194" y2="-79.7306" width="0.254" layer="1"/>
+<wire x1="15.5194" y1="-79.7306" x2="13.843" y2="-81.407" width="0.254" layer="1"/>
+<wire x1="20.5486" y1="-63.40413125" x2="20.5486" y2="-74.51786875" width="0.254" layer="1"/>
+<wire x1="24.13" y1="-57.22046875" x2="19.7104" y2="-61.64006875" width="0.254" layer="1"/>
+<wire x1="19.7104" y1="-62.56593125" x2="20.5486" y2="-63.40413125" width="0.254" layer="1"/>
+<wire x1="20.5486" y1="-74.51786875" x2="16.3576" y2="-78.70886875" width="0.254" layer="1"/>
+<wire x1="16.3576" y1="-78.70886875" x2="16.3576" y2="-79.07593125" width="0.254" layer="1"/>
+<wire x1="24.13" y1="-50.165" x2="24.13" y2="-57.22046875" width="0.254" layer="1"/>
 </signal>
 <signal name="N$20">
 <contactref element="CON1" pad="11"/>
 <contactref element="CON3" pad="9"/>
-<wire x1="23.114" y1="-48.387" x2="11.049" y2="-81.407" width="0" layer="19" extent="1-1"/>
+<wire x1="23.114" y1="-48.387" x2="23.114" y2="-57.5898875" width="0.254" layer="1"/>
+<wire x1="23.114" y1="-57.5898875" x2="19.2532" y2="-61.4506875" width="0.254" layer="1"/>
+<wire x1="13.5636" y1="-79.07593125" x2="12.90893125" y2="-79.7306" width="0.254" layer="1"/>
+<wire x1="12.90893125" y1="-79.7306" x2="12.7254" y2="-79.7306" width="0.254" layer="1"/>
+<wire x1="12.7254" y1="-79.7306" x2="11.049" y2="-81.407" width="0.254" layer="1"/>
+<wire x1="19.2532" y1="-63.49426875" x2="18.3134" y2="-64.43406875" width="0.254" layer="1"/>
+<wire x1="19.2532" y1="-61.4506875" x2="19.2532" y2="-63.49426875" width="0.254" layer="1"/>
+<wire x1="18.3134" y1="-64.43406875" x2="18.3134" y2="-73.95906875" width="0.254" layer="1"/>
+<wire x1="18.3134" y1="-73.95906875" x2="13.5636" y2="-78.70886875" width="0.254" layer="1"/>
+<wire x1="13.5636" y1="-78.70886875" x2="13.5636" y2="-79.07593125" width="0.254" layer="1"/>
 </signal>
 <signal name="N$21">
 <contactref element="CON1" pad="12"/>
 <contactref element="CON5" pad="7"/>
-<wire x1="16.637" y1="-31.877" x2="20.32" y2="-48.387" width="0" layer="19" extent="1-1"/>
+<wire x1="20.32" y1="-48.387" x2="20.32" y2="-35.56" width="0.254" layer="1"/>
+<wire x1="20.32" y1="-35.56" x2="16.637" y2="-31.877" width="0.254" layer="1"/>
 </signal>
 <signal name="N$22">
 <contactref element="CON1" pad="13"/>
 <contactref element="CON5" pad="8"/>
-<wire x1="13.843" y1="-31.877" x2="17.526" y2="-48.387" width="0" layer="19" extent="1-1"/>
+<wire x1="13.843" y1="-31.877" x2="17.526" y2="-35.56" width="0.254" layer="1"/>
+<wire x1="17.526" y1="-35.56" x2="17.526" y2="-48.387" width="0.254" layer="1"/>
 </signal>
 <signal name="N$23">
 <contactref element="CON1" pad="14"/>
 <contactref element="CON5" pad="9"/>
-<wire x1="11.049" y1="-31.877" x2="14.732" y2="-48.387" width="0" layer="19" extent="1-1"/>
+<wire x1="11.049" y1="-31.877" x2="14.732" y2="-35.56" width="0.254" layer="1"/>
+<wire x1="14.732" y1="-35.56" x2="14.732" y2="-48.387" width="0.254" layer="1"/>
 </signal>
 <signal name="N$24">
 <contactref element="CON2" pad="7"/>
@@ -899,7 +1033,17 @@ design rules under a new name.</description>
 <signal name="N$27">
 <contactref element="CON2" pad="4"/>
 </signal>
+<signal name="N$28">
+<contactref element="CON1" pad="6"/>
+</signal>
 </signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
 </board>
 </drawing>
 </eagle>

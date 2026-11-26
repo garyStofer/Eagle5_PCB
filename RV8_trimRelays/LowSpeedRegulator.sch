@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE eagle SYSTEM "eagle.dtd">
-<eagle version="6.4">
+<eagle version="9.6.2">
 <drawing>
 <settings>
 <setting alwaysvectorfont="no"/>
+<setting keepoldvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
@@ -12477,95 +12478,111 @@ Source: http://products.nichicon.co.jp/en/pdf/XJA043/e-ud.pdf</description>
 </deviceset>
 </devicesets>
 </library>
-<library name="switch">
+<library name="switch" urn="urn:adsk.eagle:library:380">
 <description>&lt;b&gt;Switches&lt;/b&gt;&lt;p&gt;
 Marquardt, Siemens, C&amp;K, ITT, and others&lt;p&gt;
 &lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
 <packages>
-<package name="316-923">
+<package name="320-938" urn="urn:adsk.eagle:footprint:27541/1" library_version="3">
 <description>&lt;b&gt;TOGGLE SWITCH&lt;/b&gt;&lt;p&gt;
-Mors, distributor RS Components</description>
-<wire x1="-0.762" y1="-10.668" x2="16.383" y2="-10.668" width="0.1524" layer="21"/>
-<wire x1="16.383" y1="10.668" x2="-0.762" y2="10.668" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-3.175" x2="-7.239" y2="-3.175" width="0.1524" layer="21"/>
-<wire x1="-7.239" y1="-3.175" x2="-7.239" y2="-1.143" width="0.1524" layer="21"/>
-<wire x1="-7.239" y1="3.302" x2="-0.762" y2="3.302" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="3.302" x2="-0.762" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-7.239" y1="-1.143" x2="-16.764" y2="-3.683" width="0.1524" layer="21"/>
-<wire x1="-7.239" y1="-1.143" x2="-7.239" y2="1.143" width="0.1524" layer="21"/>
-<wire x1="-7.239" y1="1.143" x2="-16.764" y2="-0.635" width="0.1524" layer="21"/>
-<wire x1="-16.764" y1="-3.683" x2="-16.764" y2="-0.635" width="0.1524" layer="21" curve="-180"/>
-<wire x1="-7.239" y1="1.143" x2="-7.239" y2="3.302" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-4.572" x2="-1.016" y2="-4.572" width="0.1524" layer="51"/>
-<wire x1="-2.794" y1="4.572" x2="-3.048" y2="4.318" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="4.318" x2="-3.302" y2="4.572" width="0.1524" layer="21"/>
-<wire x1="-5.08" y1="4.572" x2="-5.334" y2="4.318" width="0.1524" layer="21"/>
-<wire x1="-5.08" y1="4.572" x2="-3.302" y2="4.572" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="4.572" x2="-0.762" y2="4.318" width="0.1524" layer="51"/>
-<wire x1="-1.016" y1="4.572" x2="-0.762" y2="4.572" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="4.572" x2="-0.762" y2="4.318" width="0.1524" layer="51"/>
-<wire x1="-5.334" y1="-4.318" x2="-5.08" y2="-4.572" width="0.1524" layer="21"/>
-<wire x1="-5.334" y1="-4.318" x2="-5.334" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="-4.318" x2="-3.302" y2="-4.572" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="-4.318" x2="-3.048" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-3.302" y1="-4.572" x2="-5.08" y2="-4.572" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="-4.318" x2="-2.794" y2="-4.572" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-4.318" x2="-1.016" y2="-4.572" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="-4.318" x2="-0.762" y2="-4.572" width="0.1524" layer="51"/>
-<wire x1="-5.334" y1="0" x2="-5.08" y2="0" width="0.1524" layer="21"/>
-<wire x1="-5.334" y1="0" x2="-5.334" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="0" x2="-3.048" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="0" x2="-2.794" y2="0" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="0.254" x2="-1.016" y2="0" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="0.254" x2="-0.762" y2="0" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="0" x2="-0.762" y2="0" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="0" x2="-0.762" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="0" x2="-0.762" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-0.254" x2="-0.762" y2="-3.175" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="0.254" x2="-2.794" y2="0" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="0.254" x2="-3.048" y2="4.318" width="0.1524" layer="21"/>
-<wire x1="-2.794" y1="0" x2="-1.016" y2="0" width="0.1524" layer="21"/>
-<wire x1="-2.794" y1="0" x2="-3.048" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="-0.254" x2="-3.048" y2="0" width="0.1524" layer="21"/>
-<wire x1="-3.048" y1="-0.254" x2="-3.302" y2="0" width="0.1524" layer="21"/>
-<wire x1="-3.302" y1="0" x2="-3.048" y2="0" width="0.1524" layer="21"/>
-<wire x1="-3.302" y1="0" x2="-3.048" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-5.334" y1="0.254" x2="-5.08" y2="0" width="0.1524" layer="21"/>
-<wire x1="-5.334" y1="0.254" x2="-5.334" y2="4.318" width="0.1524" layer="21"/>
-<wire x1="-5.08" y1="0" x2="-3.302" y2="0" width="0.1524" layer="21"/>
-<wire x1="-5.08" y1="0" x2="-5.334" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="-5.334" y1="-0.254" x2="-5.334" y2="0" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-4.572" x2="-0.762" y2="-6.223" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="-6.223" x2="-0.762" y2="-10.668" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="-4.572" x2="-1.27" y2="-4.572" width="0.1524" layer="51"/>
-<wire x1="-1.27" y1="-4.572" x2="-2.794" y2="-4.572" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="-4.318" x2="-0.762" y2="-3.937" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="-3.937" x2="-0.762" y2="-3.175" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="4.572" x2="-0.762" y2="6.223" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="6.223" x2="-0.762" y2="10.668" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="4.572" x2="-1.27" y2="4.572" width="0.1524" layer="51"/>
-<wire x1="-1.27" y1="4.572" x2="-2.794" y2="4.572" width="0.1524" layer="21"/>
-<wire x1="-0.762" y1="4.318" x2="-0.762" y2="3.937" width="0.1524" layer="51"/>
-<wire x1="-0.762" y1="3.937" x2="-0.762" y2="3.302" width="0.1524" layer="21"/>
-<wire x1="16.383" y1="-10.668" x2="16.383" y2="-5.969" width="0.1524" layer="21"/>
-<wire x1="16.383" y1="-4.191" x2="16.383" y2="-5.969" width="0.1524" layer="51"/>
-<wire x1="16.383" y1="10.668" x2="16.383" y2="5.969" width="0.1524" layer="21"/>
-<wire x1="16.383" y1="4.191" x2="16.383" y2="5.969" width="0.1524" layer="51"/>
-<wire x1="16.383" y1="4.191" x2="16.383" y2="-4.191" width="0.1524" layer="21"/>
-<pad name="B" x="0" y="-5.08" drill="1.016" diameter="2.54"/>
-<pad name="B1" x="0" y="5.08" drill="1.016" diameter="2.54"/>
-<pad name="6" x="10.16" y="-7.62" drill="1.016" shape="octagon"/>
-<pad name="1" x="10.16" y="7.62" drill="1.016" shape="octagon"/>
-<pad name="5" x="15.24" y="-5.08" drill="1.016" shape="octagon"/>
-<pad name="3" x="10.16" y="2.54" drill="1.016" shape="octagon"/>
-<pad name="2" x="15.24" y="5.08" drill="1.016" shape="octagon"/>
-<pad name="4" x="10.16" y="-2.54" drill="1.016" shape="octagon"/>
-<text x="-0.508" y="11.43" size="1.778" layer="25" ratio="10">&gt;NAME</text>
-<text x="1.397" y="-0.889" size="1.778" layer="27" ratio="10">&gt;VALUE</text>
+distributor RS Components</description>
+<wire x1="-5.4102" y1="6.6802" x2="-6.0452" y2="6.0452" width="0.1524" layer="21"/>
+<wire x1="-5.4102" y1="6.6802" x2="5.4102" y2="6.6802" width="0.1524" layer="21"/>
+<wire x1="6.0452" y1="6.0452" x2="5.4102" y2="6.6802" width="0.1524" layer="21"/>
+<wire x1="5.4102" y1="-6.6802" x2="6.0452" y2="-6.0452" width="0.1524" layer="21"/>
+<wire x1="5.4102" y1="-6.6802" x2="-5.4102" y2="-6.6802" width="0.1524" layer="21"/>
+<wire x1="-6.0452" y1="-6.0452" x2="-5.4102" y2="-6.6802" width="0.1524" layer="21"/>
+<wire x1="6.0452" y1="6.0452" x2="6.0452" y2="-6.0452" width="0.1524" layer="21"/>
+<wire x1="-6.0452" y1="-6.0452" x2="-6.0452" y2="6.0452" width="0.1524" layer="21"/>
+<wire x1="4.318" y1="2.286" x2="4.318" y2="-2.286" width="0.1524" layer="51"/>
+<wire x1="-4.318" y1="2.286" x2="-4.318" y2="-2.286" width="0.1524" layer="51"/>
+<wire x1="4.318" y1="2.286" x2="0" y2="5.08" width="0.1524" layer="51"/>
+<wire x1="0" y1="5.08" x2="-4.318" y2="2.286" width="0.1524" layer="51"/>
+<wire x1="-4.318" y1="-2.286" x2="0" y2="-5.08" width="0.1524" layer="51"/>
+<wire x1="0" y1="-5.08" x2="4.318" y2="-2.286" width="0.1524" layer="51"/>
+<wire x1="1.905" y1="-1.27" x2="2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="2.54" y1="-1.905" x2="2.54" y2="-2.54" width="0.1524" layer="51"/>
+<wire x1="1.905" y1="-3.175" x2="2.54" y2="-2.54" width="0.1524" layer="51"/>
+<wire x1="1.905" y1="-3.175" x2="-1.905" y2="-3.175" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="-1.905" y2="-3.175" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-1.905" y1="-1.27" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-1.905" y1="-1.27" x2="1.905" y2="-1.27" width="0.1524" layer="51"/>
+<wire x1="1.6002" y1="1.27" x2="2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-1.6002" y1="1.27" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="51" curve="-270"/>
+<wire x1="-2.54" y1="-1.27" x2="2.54" y2="-1.27" width="0.1524" layer="51" curve="-233.130102"/>
+<wire x1="-1.6002" y1="1.27" x2="1.6002" y2="1.27" width="0.1524" layer="51"/>
+<pad name="3" x="-2.3876" y="-4.0132" drill="2.0066" shape="octagon"/>
+<pad name="2" x="-2.3876" y="0" drill="2.0066" shape="octagon"/>
+<pad name="1" x="-2.3876" y="4.0132" drill="2.0066" shape="octagon"/>
+<pad name="4" x="2.3876" y="4.0132" drill="2.0066" shape="octagon"/>
+<pad name="5" x="2.3876" y="0" drill="2.0066" shape="octagon"/>
+<pad name="6" x="2.3876" y="-4.0132" drill="2.0066" shape="octagon"/>
+<text x="-5.08" y="7.62" size="1.778" layer="25" ratio="10">&gt;NAME</text>
+<text x="-5.08" y="-9.525" size="1.778" layer="27" ratio="10">&gt;VALUE</text>
+</package>
+<package name="320-916" urn="urn:adsk.eagle:footprint:27534/1" library_version="3">
+<description>&lt;b&gt;TOGGLE SWITCH&lt;/b&gt;&lt;p&gt;
+distributor RS Components</description>
+<wire x1="-2.8702" y1="6.6802" x2="-3.5052" y2="6.0452" width="0.1524" layer="21"/>
+<wire x1="-2.8702" y1="6.6802" x2="2.8702" y2="6.6802" width="0.1524" layer="21"/>
+<wire x1="3.5052" y1="6.0452" x2="2.8702" y2="6.6802" width="0.1524" layer="21"/>
+<wire x1="2.8702" y1="-6.6802" x2="3.5052" y2="-6.0452" width="0.1524" layer="21"/>
+<wire x1="2.8702" y1="-6.6802" x2="-2.8702" y2="-6.6802" width="0.1524" layer="21"/>
+<wire x1="-3.5052" y1="-6.0452" x2="-2.8702" y2="-6.6802" width="0.1524" layer="21"/>
+<wire x1="4.318" y1="2.286" x2="4.318" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="-4.318" y1="2.286" x2="-4.318" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="1.905" y1="-1.27" x2="2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="2.54" y1="-1.905" x2="2.54" y2="-2.54" width="0.1524" layer="51"/>
+<wire x1="1.905" y1="-3.175" x2="2.54" y2="-2.54" width="0.1524" layer="51"/>
+<wire x1="1.905" y1="-3.175" x2="-1.905" y2="-3.175" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="-1.905" y2="-3.175" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-1.905" y1="-1.27" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-1.905" y1="-1.27" x2="1.905" y2="-1.27" width="0.1524" layer="51"/>
+<wire x1="1.6002" y1="1.27" x2="2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="3.5052" y1="-6.0452" x2="3.5052" y2="-2.8702" width="0.1524" layer="21"/>
+<wire x1="3.5052" y1="6.0452" x2="3.5052" y2="2.8702" width="0.1524" layer="21"/>
+<wire x1="-3.5052" y1="2.8702" x2="-3.5052" y2="6.0452" width="0.1524" layer="21"/>
+<wire x1="-3.5052" y1="-6.0452" x2="-3.5052" y2="-2.8194" width="0.1524" layer="21"/>
+<wire x1="-1.6002" y1="1.27" x2="-2.54" y2="-1.905" width="0.1524" layer="51"/>
+<wire x1="-2.54" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="51" curve="-270"/>
+<wire x1="-2.54" y1="-1.27" x2="2.54" y2="-1.27" width="0.1524" layer="51" curve="-233.130102"/>
+<wire x1="-1.6002" y1="1.27" x2="1.6002" y2="1.27" width="0.1524" layer="51"/>
+<wire x1="-4.318" y1="-2.286" x2="-3.5052" y2="-2.8194" width="0.1524" layer="21"/>
+<wire x1="-3.5052" y1="-2.8194" x2="0" y2="-5.08" width="0.1524" layer="51"/>
+<wire x1="4.318" y1="-2.286" x2="3.5052" y2="-2.8702" width="0.1524" layer="21"/>
+<wire x1="3.5052" y1="-2.8702" x2="0" y2="-5.08" width="0.1524" layer="51"/>
+<wire x1="4.318" y1="2.286" x2="3.5052" y2="2.8702" width="0.1524" layer="21"/>
+<wire x1="3.5052" y1="2.8702" x2="0" y2="5.08" width="0.1524" layer="51"/>
+<wire x1="-4.318" y1="2.286" x2="-3.5052" y2="2.8702" width="0.1524" layer="21"/>
+<wire x1="-3.5052" y1="2.8702" x2="0" y2="5.08" width="0.1524" layer="51"/>
+<pad name="3" x="0" y="-4.0132" drill="2.0066" shape="long"/>
+<pad name="2" x="0" y="0" drill="2.0066" shape="long"/>
+<pad name="1" x="0" y="4.0132" drill="2.0066" shape="long"/>
+<text x="-2.54" y="7.62" size="1.778" layer="25" ratio="10">&gt;NAME</text>
+<text x="-2.54" y="-9.525" size="1.778" layer="27" ratio="10">&gt;VALUE</text>
 </package>
 </packages>
+<packages3d>
+<package3d name="320-938" urn="urn:adsk.eagle:package:27685/1" type="box" library_version="3">
+<description>TOGGLE SWITCH
+distributor RS Components</description>
+<packageinstances>
+<packageinstance name="320-938"/>
+</packageinstances>
+</package3d>
+<package3d name="320-916" urn="urn:adsk.eagle:package:27678/1" type="box" library_version="3">
+<description>TOGGLE SWITCH
+distributor RS Components</description>
+<packageinstances>
+<packageinstance name="320-916"/>
+</packageinstances>
+</package3d>
+</packages3d>
 <symbols>
-<symbol name="U2">
+<symbol name="U2" urn="urn:adsk.eagle:symbol:27530/1" library_version="3">
 <wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
 <wire x1="0" y1="-1.905" x2="-1.905" y2="3.175" width="0.254" layer="94"/>
 <wire x1="1.27" y1="2.54" x2="2.54" y2="2.54" width="0.254" layer="94"/>
@@ -12580,7 +12597,7 @@ Mors, distributor RS Components</description>
 <pin name="S" x="2.54" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
 <pin name="O" x="-2.54" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
 </symbol>
-<symbol name="KS-UB-">
+<symbol name="KS-U-" urn="urn:adsk.eagle:symbol:27540/1" library_version="3">
 <wire x1="-3.81" y1="1.905" x2="-2.54" y2="1.905" width="0.254" layer="94"/>
 <wire x1="-3.81" y1="1.905" x2="-3.81" y2="0" width="0.254" layer="94"/>
 <wire x1="-3.81" y1="0" x2="-1.905" y2="0" width="0.1524" layer="94"/>
@@ -12600,38 +12617,85 @@ Mors, distributor RS Components</description>
 <wire x1="1.905" y1="0" x2="2.413" y2="0" width="0.1524" layer="94"/>
 <wire x1="3.175" y1="0" x2="3.683" y2="0" width="0.1524" layer="94"/>
 <wire x1="4.445" y1="0" x2="4.953" y2="0" width="0.1524" layer="94"/>
-<wire x1="7.62" y1="-3.175" x2="7.62" y2="3.175" width="0.254" layer="94"/>
 <text x="-3.81" y="2.54" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
 <text x="-6.35" y="-1.905" size="1.778" layer="95" rot="R90">&gt;PART</text>
 <pin name="P" x="2.54" y="-5.08" visible="pad" length="short" direction="pas" rot="R90"/>
 <pin name="S" x="5.08" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
 <pin name="O" x="0" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
-<pin name="B" x="7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1" rot="R90"/>
-<pin name="B1" x="7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1" rot="R270"/>
+</symbol>
+<symbol name="KS-U" urn="urn:adsk.eagle:symbol:27532/1" library_version="3">
+<wire x1="-3.81" y1="1.905" x2="-2.54" y2="1.905" width="0.254" layer="94"/>
+<wire x1="-3.81" y1="1.905" x2="-3.81" y2="0" width="0.254" layer="94"/>
+<wire x1="-3.81" y1="0" x2="-1.905" y2="0" width="0.1524" layer="94"/>
+<wire x1="-3.81" y1="0" x2="-3.81" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-1.27" y1="0" x2="-0.762" y2="0" width="0.1524" layer="94"/>
+<wire x1="-5.08" y1="1.905" x2="-3.81" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0.254" y1="0" x2="0.635" y2="0" width="0.1524" layer="94"/>
+<wire x1="1.27" y1="0" x2="1.905" y2="0" width="0.1524" layer="94"/>
+<wire x1="2.54" y1="-3.175" x2="2.54" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-1.905" x2="0.635" y2="3.175" width="0.254" layer="94"/>
+<wire x1="3.81" y1="2.54" x2="5.08" y2="2.54" width="0.254" layer="94"/>
+<wire x1="5.08" y1="2.54" x2="5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="1.27" y2="2.54" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-0.762" y1="0" x2="-0.254" y2="-0.762" width="0.1524" layer="94"/>
+<wire x1="-0.254" y1="-0.762" x2="0.254" y2="0" width="0.1524" layer="94"/>
+<text x="-6.35" y="-1.905" size="1.778" layer="95" rot="R90">&gt;NAME</text>
+<text x="-3.81" y="2.54" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
+<pin name="P" x="2.54" y="-5.08" visible="pad" length="short" direction="pas" rot="R90"/>
+<pin name="S" x="5.08" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
+<pin name="O" x="0" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
 </symbol>
 </symbols>
 <devicesets>
-<deviceset name="316-923" prefix="S" uservalue="yes">
+<deviceset name="320-938" urn="urn:adsk.eagle:component:27767/2" prefix="S" uservalue="yes" library_version="3">
 <description>&lt;b&gt;TOGGLE SWITCH&lt;/b&gt;&lt;p&gt;
-Mors, distributor RS Components</description>
+distributor RS Components</description>
 <gates>
-<gate name="B" symbol="U2" x="15.24" y="0" addlevel="always"/>
-<gate name="2" symbol="KS-UB-" x="0" y="0" addlevel="must"/>
+<gate name="B" symbol="U2" x="12.7" y="0" addlevel="always"/>
+<gate name="1" symbol="KS-U-" x="0" y="0" addlevel="must"/>
 </gates>
 <devices>
-<device name="" package="316-923">
+<device name="" package="320-938">
 <connects>
-<connect gate="2" pin="B" pad="B"/>
-<connect gate="2" pin="B1" pad="B1"/>
-<connect gate="2" pin="O" pad="1"/>
-<connect gate="2" pin="P" pad="2"/>
-<connect gate="2" pin="S" pad="3"/>
+<connect gate="1" pin="O" pad="1"/>
+<connect gate="1" pin="P" pad="2"/>
+<connect gate="1" pin="S" pad="3"/>
 <connect gate="B" pin="O" pad="4"/>
 <connect gate="B" pin="P" pad="5"/>
 <connect gate="B" pin="S" pad="6"/>
 </connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:27685/1"/>
+</package3dinstances>
 <technologies>
-<technology name=""/>
+<technology name="">
+<attribute name="POPULARITY" value="1" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="320-916" urn="urn:adsk.eagle:component:27763/2" prefix="S" uservalue="yes" library_version="3">
+<description>&lt;b&gt;TOGGLE SWITCH&lt;/b&gt;&lt;p&gt;
+distributor RS Components</description>
+<gates>
+<gate name="1" symbol="KS-U" x="-2.54" y="0"/>
+</gates>
+<devices>
+<device name="" package="320-916">
+<connects>
+<connect gate="1" pin="O" pad="1"/>
+<connect gate="1" pin="P" pad="2"/>
+<connect gate="1" pin="S" pad="3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:27678/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="4" constant="no"/>
+</technology>
 </technologies>
 </device>
 </devices>
@@ -12663,41 +12727,62 @@ Mors, distributor RS Components</description>
 <part name="12_V2" library="wirepad" deviceset="3,17/1,1" device=""/>
 <part name="GND1" library="wirepad" deviceset="3,17/1,1" device=""/>
 <part name="C2" library="rcl" deviceset="CPOL-US" device="SMCD" value="47Uf /25V"/>
-<part name="S1" library="switch" deviceset="316-923" device=""/>
+<part name="S2" library="switch" library_urn="urn:adsk.eagle:library:380" deviceset="320-938" device="" package3d_urn="urn:adsk.eagle:package:27685/1"/>
+<part name="S1" library="switch" library_urn="urn:adsk.eagle:library:380" deviceset="320-916" device="" package3d_urn="urn:adsk.eagle:package:27678/1"/>
 </parts>
 <sheets>
 <sheet>
 <plain>
-<text x="-12.7" y="124.46" size="2.1844" layer="97">To Servo_Motor_VCC</text>
-<text x="22.86" y="93.98" size="2.1844" layer="97">Toggle Switch with neutral position, wired discrtely</text>
-<text x="-22.86" y="137.16" size="5.08" layer="97">Trim Servo High-Off-Low speed control RV8 N427GS</text>
-<text x="22.86" y="88.9" size="2.1844" layer="97">Located on instrument panel Lower LH corner</text>
+<text x="-71.12" y="104.14" size="2.1844" layer="97">To Servo_Motor_relay box</text>
+<text x="-20.32" y="124.46" size="2.1844" layer="97">Toggle Switch with neutral position, wired discrtely</text>
+<text x="-71.12" y="134.62" size="5.08" layer="97">Trim Servo High-Off-Low speed control RV8 N427GS</text>
+<text x="10.16" y="88.9" size="2.1844" layer="97">Located on instrument panel Lower LH corner</text>
+<text x="-45.72" y="88.9" size="1.778" layer="91">Trim Reverse Relay</text>
+<text x="33.02" y="114.3" size="1.778" layer="91">High-Low speed relais</text>
 </plain>
 <instances>
-<instance part="IC1" gate="A1" x="38.1" y="76.2"/>
-<instance part="R1" gate="G$1" x="58.42" y="71.12" rot="R90"/>
-<instance part="R2" gate="G$1" x="58.42" y="55.88" rot="R90"/>
-<instance part="6V_OUT2" gate="1" x="99.06" y="76.2" smashed="yes" rot="R180">
-<attribute name="VALUE" x="100.203" y="79.502" size="1.778" layer="96" rot="R180"/>
+<instance part="IC1" gate="A1" x="38.1" y="76.2" smashed="yes">
+<attribute name="NAME" x="30.48" y="81.915" size="1.778" layer="95"/>
+<attribute name="VALUE" x="30.48" y="79.375" size="1.778" layer="96"/>
 </instance>
-<instance part="GND" gate="1" x="-5.08" y="50.8"/>
+<instance part="R1" gate="G$1" x="58.42" y="71.12" smashed="yes" rot="R90">
+<attribute name="NAME" x="56.9214" y="67.31" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="61.722" y="67.31" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="R2" gate="G$1" x="58.42" y="55.88" smashed="yes" rot="R90">
+<attribute name="NAME" x="56.9214" y="52.07" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="61.722" y="52.07" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="6V_OUT2" gate="1" x="76.2" y="78.74" smashed="yes" rot="R180">
+<attribute name="VALUE" x="77.343" y="82.042" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="GND" gate="1" x="-5.08" y="50.8" smashed="yes">
+<attribute name="NAME" x="-6.223" y="52.6542" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-6.223" y="47.498" size="1.778" layer="96"/>
+</instance>
 <instance part="12_V" gate="1" x="0" y="91.44" smashed="yes">
 <attribute name="VALUE" x="-1.143" y="88.138" size="1.778" layer="96"/>
 </instance>
-<instance part="6V_OUT1" gate="1" x="99.06" y="83.82" smashed="yes" rot="R180">
-<attribute name="VALUE" x="100.203" y="87.122" size="1.778" layer="96" rot="R180"/>
+<instance part="6V_OUT1" gate="1" x="76.2" y="83.82" smashed="yes" rot="R180">
+<attribute name="VALUE" x="77.343" y="87.122" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="12V" gate="1" x="0" y="83.82" smashed="yes">
 <attribute name="VALUE" x="-1.143" y="80.518" size="1.778" layer="96"/>
 </instance>
-<instance part="C1" gate="G$1" x="38.1" y="58.42"/>
-<instance part="12V_IN" gate="1" x="0" y="99.06"/>
-<instance part="8.2V_OUT3" gate="1" x="99.06" y="88.9" smashed="yes" rot="R180">
-<attribute name="NAME" x="112.903" y="97.2058" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="100.203" y="92.202" size="1.778" layer="96" rot="R180"/>
+<instance part="C1" gate="G$1" x="38.1" y="58.42" smashed="yes">
+<attribute name="NAME" x="39.116" y="59.055" size="1.778" layer="95"/>
+<attribute name="VALUE" x="39.116" y="54.229" size="1.778" layer="96"/>
 </instance>
-<instance part="6V_OUT4" gate="1" x="99.06" y="93.98" smashed="yes" rot="R180">
-<attribute name="VALUE" x="100.203" y="97.282" size="1.778" layer="96" rot="R180"/>
+<instance part="12V_IN" gate="1" x="0" y="99.06" smashed="yes">
+<attribute name="NAME" x="-1.143" y="100.9142" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-1.143" y="95.758" size="1.778" layer="96"/>
+</instance>
+<instance part="8.2V_OUT3" gate="1" x="76.2" y="88.9" smashed="yes" rot="R180">
+<attribute name="NAME" x="90.043" y="97.2058" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="77.343" y="92.202" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="6V_OUT4" gate="1" x="76.2" y="93.98" smashed="yes" rot="R180">
+<attribute name="VALUE" x="77.343" y="97.282" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="12_V2" gate="1" x="0" y="76.2" smashed="yes">
 <attribute name="VALUE" x="-1.143" y="72.898" size="1.778" layer="96"/>
@@ -12706,9 +12791,21 @@ Mors, distributor RS Components</description>
 <attribute name="NAME" x="-6.223" y="60.2742" size="1.778" layer="95"/>
 <attribute name="VALUE" x="-6.223" y="55.118" size="1.778" layer="96"/>
 </instance>
-<instance part="C2" gate="G$1" x="73.66" y="63.5"/>
-<instance part="S1" gate="B" x="50.8" y="109.22" rot="R270"/>
-<instance part="S1" gate="2" x="50.8" y="124.46" rot="R270"/>
+<instance part="C2" gate="G$1" x="73.66" y="63.5" smashed="yes">
+<attribute name="NAME" x="74.676" y="64.135" size="1.778" layer="95"/>
+<attribute name="VALUE" x="74.676" y="59.309" size="1.778" layer="96"/>
+</instance>
+<instance part="S2" gate="B" x="-33.02" y="99.06" smashed="yes" rot="R270">
+<attribute name="PART" x="-34.925" y="93.98" size="1.778" layer="95"/>
+</instance>
+<instance part="S2" gate="1" x="-33.02" y="111.76" smashed="yes" rot="R270">
+<attribute name="VALUE" x="-30.48" y="115.57" size="1.778" layer="96"/>
+<attribute name="PART" x="-34.925" y="118.11" size="1.778" layer="95"/>
+</instance>
+<instance part="S1" gate="1" x="45.72" y="124.46" smashed="yes" rot="R270">
+<attribute name="NAME" x="43.815" y="130.81" size="1.778" layer="95"/>
+<attribute name="VALUE" x="48.26" y="128.27" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -12724,6 +12821,8 @@ Mors, distributor RS Components</description>
 <wire x1="58.42" y1="63.5" x2="58.42" y2="60.96" width="0.1524" layer="91"/>
 <pinref part="C1" gate="G$1" pin="1"/>
 <wire x1="38.1" y1="60.96" x2="38.1" y2="63.5" width="0.1524" layer="91"/>
+<junction x="58.42" y="63.5"/>
+<junction x="38.1" y="63.5"/>
 </segment>
 </net>
 <net name="N$2" class="0">
@@ -12741,6 +12840,19 @@ Mors, distributor RS Components</description>
 <pinref part="C2" gate="G$1" pin="-"/>
 <wire x1="73.66" y1="58.42" x2="73.66" y2="50.8" width="0.1524" layer="91"/>
 <wire x1="73.66" y1="50.8" x2="58.42" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="5.08" y1="58.42" x2="5.08" y2="68.58" width="0.1524" layer="91"/>
+<junction x="5.08" y="58.42"/>
+<pinref part="S2" gate="1" pin="O"/>
+<wire x1="-27.94" y1="111.76" x2="-20.32" y2="111.76" width="0.1524" layer="91"/>
+<pinref part="S2" gate="B" pin="S"/>
+<wire x1="-20.32" y1="96.52" x2="-27.94" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="-20.32" y1="111.76" x2="-20.32" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="-20.32" y1="96.52" x2="-20.32" y2="68.58" width="0.1524" layer="91"/>
+<junction x="-20.32" y="96.52"/>
+<junction x="-20.32" y="96.52"/>
+<wire x1="5.08" y1="68.58" x2="-20.32" y2="68.58" width="0.1524" layer="91"/>
+<junction x="38.1" y="50.8"/>
+<junction x="58.42" y="50.8"/>
 </segment>
 </net>
 <net name="N$4" class="0">
@@ -12754,55 +12866,70 @@ Mors, distributor RS Components</description>
 <pinref part="12_V2" gate="1" pin="P"/>
 <pinref part="12V_IN" gate="1" pin="P"/>
 <wire x1="2.54" y1="99.06" x2="2.54" y2="91.44" width="0.1524" layer="91"/>
-<pinref part="S1" gate="2" pin="S"/>
-<wire x1="55.88" y1="119.38" x2="58.42" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="58.42" y1="119.38" x2="58.42" y2="106.68" width="0.1524" layer="91"/>
-<pinref part="S1" gate="B" pin="S"/>
-<wire x1="58.42" y1="106.68" x2="55.88" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="50.8" y1="119.38" x2="58.42" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="58.42" y1="119.38" x2="58.42" y2="99.06" width="0.1524" layer="91"/>
 <wire x1="2.54" y1="99.06" x2="58.42" y2="99.06" width="0.1524" layer="91"/>
-<wire x1="58.42" y1="106.68" x2="58.42" y2="99.06" width="0.1524" layer="91"/>
+<pinref part="S1" gate="1" pin="S"/>
+<junction x="2.54" y="76.2"/>
+<junction x="2.54" y="83.82"/>
+<junction x="2.54" y="91.44"/>
+<junction x="2.54" y="99.06"/>
 </segment>
 </net>
 <net name="N$3" class="0">
 <segment>
-<pinref part="S1" gate="2" pin="O"/>
-<wire x1="55.88" y1="124.46" x2="60.96" y2="124.46" width="0.1524" layer="91"/>
-<wire x1="60.96" y1="124.46" x2="60.96" y2="111.76" width="0.1524" layer="91"/>
-<pinref part="S1" gate="B" pin="O"/>
-<wire x1="60.96" y1="111.76" x2="55.88" y2="111.76" width="0.1524" layer="91"/>
 <pinref part="6V_OUT4" gate="1" pin="P"/>
 <pinref part="8.2V_OUT3" gate="1" pin="P"/>
-<wire x1="96.52" y1="93.98" x2="96.52" y2="88.9" width="0.1524" layer="91"/>
+<wire x1="73.66" y1="93.98" x2="73.66" y2="88.9" width="0.1524" layer="91"/>
 <pinref part="IC1" gate="A1" pin="VO"/>
 <pinref part="R1" gate="G$1" pin="2"/>
 <wire x1="48.26" y1="76.2" x2="58.42" y2="76.2" width="0.1524" layer="91"/>
 <pinref part="6V_OUT2" gate="1" pin="P"/>
 <pinref part="6V_OUT1" gate="1" pin="P"/>
 <wire x1="58.42" y1="76.2" x2="73.66" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="73.66" y1="76.2" x2="96.52" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="96.52" y1="83.82" x2="96.52" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="96.52" y1="88.9" x2="96.52" y2="83.82" width="0.1524" layer="91"/>
+<wire x1="73.66" y1="76.2" x2="73.66" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="73.66" y1="83.82" x2="73.66" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="73.66" y1="88.9" x2="73.66" y2="83.82" width="0.1524" layer="91"/>
 <pinref part="C2" gate="G$1" pin="+"/>
 <wire x1="73.66" y1="66.04" x2="73.66" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="60.96" y1="124.46" x2="96.52" y2="124.46" width="0.1524" layer="91"/>
-<wire x1="96.52" y1="124.46" x2="96.52" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="50.8" y1="124.46" x2="73.66" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="73.66" y1="124.46" x2="73.66" y2="93.98" width="0.1524" layer="91"/>
+<pinref part="S1" gate="1" pin="O"/>
+<junction x="73.66" y="76.2"/>
+<junction x="73.66" y="93.98"/>
+<junction x="73.66" y="88.9"/>
+<junction x="73.66" y="83.82"/>
+<junction x="58.42" y="76.2"/>
 </segment>
 </net>
 <net name="N$8" class="0">
 <segment>
-<pinref part="S1" gate="2" pin="P"/>
-<wire x1="45.72" y1="121.92" x2="38.1" y2="121.92" width="0.1524" layer="91"/>
-<pinref part="S1" gate="B" pin="P"/>
-<wire x1="38.1" y1="121.92" x2="-10.16" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="45.72" y1="109.22" x2="38.1" y2="109.22" width="0.1524" layer="91"/>
-<wire x1="38.1" y1="109.22" x2="38.1" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="40.64" y1="121.92" x2="-10.16" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="-10.16" y1="121.92" x2="-10.16" y2="104.14" width="0.1524" layer="91"/>
+<pinref part="S2" gate="1" pin="S"/>
+<wire x1="-27.94" y1="106.68" x2="-25.4" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="-25.4" y1="106.68" x2="-25.4" y2="104.14" width="0.1524" layer="91"/>
+<pinref part="S2" gate="B" pin="O"/>
+<wire x1="-25.4" y1="104.14" x2="-25.4" y2="101.6" width="0.1524" layer="91"/>
+<wire x1="-25.4" y1="101.6" x2="-27.94" y2="101.6" width="0.1524" layer="91"/>
+<wire x1="-10.16" y1="104.14" x2="-25.4" y2="104.14" width="0.1524" layer="91"/>
+<junction x="-25.4" y="104.14"/>
+<pinref part="S1" gate="1" pin="P"/>
+<junction x="40.64" y="121.92"/>
 </segment>
 </net>
-<net name="N$9" class="0">
+<net name="VCC_SERVO_OUIT" class="0">
 <segment>
-<wire x1="48.768" y1="128.27" x2="-17.78" y2="128.27" width="0.1524" layer="91"/>
-<wire x1="-17.78" y1="128.27" x2="-17.78" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="-17.78" y1="58.42" x2="-5.08" y2="58.42" width="0.1524" layer="91"/>
+<pinref part="S2" gate="1" pin="P"/>
+<wire x1="-38.1" y1="109.22" x2="-68.58" y2="109.22" width="0.1524" layer="91"/>
+<label x="-68.58" y="109.22" size="1.778" layer="95"/>
+</segment>
+</net>
+<net name="VEE_SERVO_OUT" class="0">
+<segment>
+<pinref part="S2" gate="B" pin="P"/>
+<wire x1="-38.1" y1="99.06" x2="-68.58" y2="99.06" width="0.1524" layer="91"/>
+<label x="-68.58" y="96.52" size="1.778" layer="95"/>
 </segment>
 </net>
 </nets>
@@ -12810,4 +12937,21 @@ Mors, distributor RS Components</description>
 </sheets>
 </schematic>
 </drawing>
+<compatibility>
+<note version="8.2" severity="warning">
+Since Version 8.2, EAGLE supports online libraries. The ids
+of those online libraries will not be understood (or retained)
+with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports URNs for individual library
+assets (packages, symbols, and devices). The URNs of those assets
+will not be understood (or retained) with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports the association of 3D packages
+with devices in libraries, schematics, and board files. Those 3D
+packages will not be understood (or retained) with this version.
+</note>
+</compatibility>
 </eagle>

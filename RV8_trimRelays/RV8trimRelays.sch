@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE eagle SYSTEM "eagle.dtd">
-<eagle version="6.4">
+<eagle version="9.6.2">
 <drawing>
 <settings>
 <setting alwaysvectorfont="no"/>
+<setting keepoldvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
@@ -901,7 +902,7 @@ high speed (Philips)</description>
 <part name="UP" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="VCC_RELAIS" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="DOWN" library="wirepad" deviceset="2,15/1,0" device=""/>
-<part name="GND" library="wirepad" deviceset="2,15/1,0" device=""/>
+<part name="VEE_SERVO" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="LEFT" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="RIGHT" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="M1" library="wirepad" deviceset="2,15/1,0" device=""/>
@@ -915,7 +916,6 @@ high speed (Philips)</description>
 <part name="GND1" library="supply1" deviceset="GNDA" device=""/>
 <part name="PTT_COPILOT" library="wirepad" deviceset="2,15/1,0" device=""/>
 <part name="PTT_COPILOT_GND" library="wirepad" deviceset="2,15/1,0" device=""/>
-<part name="GND2" library="supply1" deviceset="GNDA" device=""/>
 <part name="GND3" library="supply1" deviceset="GNDA" device=""/>
 <part name="CON4" library="connect" deviceset="DB9F" device=""/>
 </parts>
@@ -935,7 +935,6 @@ high speed (Philips)</description>
 <text x="27.94" y="134.62" size="2.54" layer="97">DB9 to Stick</text>
 <text x="2.54" y="27.94" size="2.54" layer="97">DB9 to elev trim motor</text>
 <text x="99.06" y="30.48" size="2.54" layer="97">DB9 to ail trim motor</text>
-<text x="-58.42" y="27.94" size="2.54" layer="97">DB9 Unused</text>
 <text x="-91.44" y="78.74" size="2.54" layer="97" rot="R90">Indicators</text>
 <text x="-5.08" y="10.16" size="2.54" layer="97">Ind 1</text>
 <text x="88.9" y="12.7" size="2.54" layer="97">Ind 1</text>
@@ -951,43 +950,140 @@ high speed (Philips)</description>
 <text x="86.36" y="48.26" size="2.54" layer="97">Realay: 2A contact . 12V coil </text>
 </plain>
 <instances>
-<instance part="K1" gate="1" x="-10.16" y="88.9" rot="R90"/>
-<instance part="K1" gate="2" x="25.4" y="93.98" rot="R270"/>
-<instance part="K1" gate="3" x="10.16" y="93.98" rot="MR270"/>
-<instance part="K2" gate="1" x="-10.16" y="60.96" rot="R90"/>
-<instance part="K2" gate="2" x="25.4" y="66.04" rot="R270"/>
-<instance part="K2" gate="3" x="10.16" y="66.04" rot="MR270"/>
-<instance part="D2" gate="G$1" x="-10.16" y="71.12" rot="R180"/>
-<instance part="D1" gate="G$1" x="-10.16" y="96.52" rot="R180"/>
-<instance part="K3" gate="1" x="81.28" y="88.9" rot="R90"/>
-<instance part="K3" gate="2" x="116.84" y="93.98" rot="R270"/>
-<instance part="K3" gate="3" x="101.6" y="93.98" rot="MR270"/>
-<instance part="K4" gate="1" x="81.28" y="60.96" rot="R90"/>
-<instance part="K4" gate="2" x="116.84" y="66.04" rot="R270"/>
-<instance part="K4" gate="3" x="101.6" y="66.04" rot="MR270"/>
-<instance part="D4" gate="G$1" x="81.28" y="71.12" rot="R180"/>
-<instance part="D3" gate="G$1" x="81.28" y="96.52" rot="R180"/>
-<instance part="VCC_SERVO" gate="1" x="-33.02" y="106.68"/>
-<instance part="UP" gate="1" x="-33.02" y="101.6"/>
-<instance part="VCC_RELAIS" gate="1" x="-33.02" y="88.9"/>
-<instance part="DOWN" gate="1" x="-33.02" y="53.34"/>
-<instance part="GND" gate="1" x="-33.02" y="43.18"/>
-<instance part="LEFT" gate="1" x="66.04" y="101.6"/>
-<instance part="RIGHT" gate="1" x="66.04" y="53.34"/>
-<instance part="M1" gate="1" x="17.78" y="86.36" rot="R90"/>
-<instance part="M2" gate="1" x="17.78" y="76.2" rot="R270"/>
-<instance part="M3" gate="1" x="109.22" y="86.36" rot="R90"/>
-<instance part="M4" gate="1" x="109.22" y="76.2" rot="R270"/>
-<instance part="CON5" gate="G$1" x="17.78" y="7.62" rot="R90"/>
-<instance part="CON1" gate="G$1" x="-81.28" y="86.36" rot="R90"/>
-<instance part="CON2" gate="G$1" x="7.62" y="134.62" rot="R180"/>
-<instance part="CON3" gate="G$1" x="111.76" y="7.62" rot="R90"/>
-<instance part="GND1" gate="1" x="-83.82" y="30.48"/>
-<instance part="PTT_COPILOT" gate="1" x="-63.5" y="129.54" rot="R270"/>
-<instance part="PTT_COPILOT_GND" gate="1" x="-55.88" y="129.54" rot="R270"/>
-<instance part="GND2" gate="1" x="-48.26" y="121.92"/>
-<instance part="GND3" gate="1" x="33.02" y="121.92"/>
-<instance part="CON4" gate="G$1" x="68.58" y="7.62" rot="R90"/>
+<instance part="K1" gate="1" x="-10.16" y="88.9" smashed="yes" rot="R90">
+<attribute name="VALUE" x="-13.081" y="90.17" size="1.778" layer="96" rot="R90"/>
+<attribute name="PART" x="-15.24" y="90.17" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="K1" gate="2" x="25.4" y="93.98" smashed="yes" rot="R270">
+<attribute name="PART" x="25.4" y="91.44" size="1.778" layer="95" rot="R270"/>
+</instance>
+<instance part="K1" gate="3" x="10.16" y="93.98" smashed="yes" rot="MR270">
+<attribute name="PART" x="10.16" y="91.44" size="1.778" layer="95" rot="MR270"/>
+</instance>
+<instance part="K2" gate="1" x="-10.16" y="60.96" smashed="yes" rot="R90">
+<attribute name="VALUE" x="-13.081" y="62.23" size="1.778" layer="96" rot="R90"/>
+<attribute name="PART" x="-15.24" y="62.23" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="K2" gate="2" x="25.4" y="66.04" smashed="yes" rot="R270">
+<attribute name="PART" x="25.4" y="63.5" size="1.778" layer="95" rot="R270"/>
+</instance>
+<instance part="K2" gate="3" x="10.16" y="66.04" smashed="yes" rot="MR270">
+<attribute name="PART" x="10.16" y="63.5" size="1.778" layer="95" rot="MR270"/>
+</instance>
+<instance part="D2" gate="G$1" x="-10.16" y="71.12" smashed="yes" rot="R180">
+<attribute name="NAME" x="-12.7" y="70.6374" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="-12.7" y="73.4314" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="D1" gate="G$1" x="-10.16" y="96.52" smashed="yes" rot="R180">
+<attribute name="NAME" x="-12.7" y="96.0374" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="-12.7" y="98.8314" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="K3" gate="1" x="81.28" y="88.9" smashed="yes" rot="R90">
+<attribute name="VALUE" x="78.359" y="90.17" size="1.778" layer="96" rot="R90"/>
+<attribute name="PART" x="76.2" y="90.17" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="K3" gate="2" x="116.84" y="93.98" smashed="yes" rot="R270">
+<attribute name="PART" x="116.84" y="91.44" size="1.778" layer="95" rot="R270"/>
+</instance>
+<instance part="K3" gate="3" x="101.6" y="93.98" smashed="yes" rot="MR270">
+<attribute name="PART" x="101.6" y="91.44" size="1.778" layer="95" rot="MR270"/>
+</instance>
+<instance part="K4" gate="1" x="81.28" y="60.96" smashed="yes" rot="R90">
+<attribute name="VALUE" x="78.359" y="62.23" size="1.778" layer="96" rot="R90"/>
+<attribute name="PART" x="76.2" y="62.23" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="K4" gate="2" x="116.84" y="66.04" smashed="yes" rot="R270">
+<attribute name="PART" x="116.84" y="63.5" size="1.778" layer="95" rot="R270"/>
+</instance>
+<instance part="K4" gate="3" x="101.6" y="66.04" smashed="yes" rot="MR270">
+<attribute name="PART" x="101.6" y="63.5" size="1.778" layer="95" rot="MR270"/>
+</instance>
+<instance part="D4" gate="G$1" x="81.28" y="71.12" smashed="yes" rot="R180">
+<attribute name="NAME" x="78.74" y="70.6374" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="78.74" y="73.4314" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="D3" gate="G$1" x="81.28" y="96.52" smashed="yes" rot="R180">
+<attribute name="NAME" x="78.74" y="96.0374" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="78.74" y="98.8314" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="VCC_SERVO" gate="1" x="-33.02" y="106.68" smashed="yes">
+<attribute name="NAME" x="-34.163" y="108.5342" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-34.163" y="103.378" size="1.778" layer="96"/>
+</instance>
+<instance part="UP" gate="1" x="-33.02" y="101.6" smashed="yes">
+<attribute name="NAME" x="-34.163" y="103.4542" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-34.163" y="98.298" size="1.778" layer="96"/>
+</instance>
+<instance part="VCC_RELAIS" gate="1" x="-33.02" y="88.9" smashed="yes">
+<attribute name="NAME" x="-34.163" y="90.7542" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-34.163" y="85.598" size="1.778" layer="96"/>
+</instance>
+<instance part="DOWN" gate="1" x="-33.02" y="53.34" smashed="yes">
+<attribute name="NAME" x="-34.163" y="55.1942" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-34.163" y="50.038" size="1.778" layer="96"/>
+</instance>
+<instance part="VEE_SERVO" gate="1" x="-33.02" y="43.18" smashed="yes">
+<attribute name="NAME" x="-34.163" y="45.0342" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-34.163" y="39.878" size="1.778" layer="96"/>
+</instance>
+<instance part="LEFT" gate="1" x="66.04" y="101.6" smashed="yes">
+<attribute name="NAME" x="64.897" y="103.4542" size="1.778" layer="95"/>
+<attribute name="VALUE" x="64.897" y="98.298" size="1.778" layer="96"/>
+</instance>
+<instance part="RIGHT" gate="1" x="66.04" y="53.34" smashed="yes">
+<attribute name="NAME" x="64.897" y="55.1942" size="1.778" layer="95"/>
+<attribute name="VALUE" x="64.897" y="50.038" size="1.778" layer="96"/>
+</instance>
+<instance part="M1" gate="1" x="17.78" y="86.36" smashed="yes" rot="R90">
+<attribute name="NAME" x="15.9258" y="85.217" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="21.082" y="85.217" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="M2" gate="1" x="17.78" y="76.2" smashed="yes" rot="R270">
+<attribute name="NAME" x="19.6342" y="77.343" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="14.478" y="77.343" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="M3" gate="1" x="109.22" y="86.36" smashed="yes" rot="R90">
+<attribute name="NAME" x="107.3658" y="85.217" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="112.522" y="85.217" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="M4" gate="1" x="109.22" y="76.2" smashed="yes" rot="R270">
+<attribute name="NAME" x="111.0742" y="77.343" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="105.918" y="77.343" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="CON5" gate="G$1" x="17.78" y="7.62" smashed="yes" rot="R90">
+<attribute name="NAME" x="12.065" y="-5.08" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="12.065" y="9.525" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="CON1" gate="G$1" x="-81.28" y="86.36" smashed="yes" rot="R90">
+<attribute name="NAME" x="-87.63" y="68.58" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="-87.63" y="91.44" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="CON2" gate="G$1" x="7.62" y="134.62" smashed="yes" rot="R180">
+<attribute name="NAME" x="20.32" y="128.905" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="5.715" y="128.905" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="CON3" gate="G$1" x="111.76" y="7.62" smashed="yes" rot="R90">
+<attribute name="NAME" x="106.045" y="-5.08" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="106.045" y="9.525" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="GND1" gate="1" x="-83.82" y="30.48" smashed="yes">
+<attribute name="VALUE" x="-86.36" y="27.94" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="PTT_COPILOT" gate="1" x="-63.5" y="129.54" smashed="yes" rot="R270">
+<attribute name="NAME" x="-61.6458" y="130.683" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="-66.802" y="130.683" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="PTT_COPILOT_GND" gate="1" x="-55.88" y="129.54" smashed="yes" rot="R270">
+<attribute name="NAME" x="-54.0258" y="130.683" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="-59.182" y="130.683" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="GND3" gate="1" x="33.02" y="121.92" smashed="yes">
+<attribute name="VALUE" x="30.48" y="119.38" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="CON4" gate="G$1" x="68.58" y="7.62" smashed="yes" rot="R90">
+<attribute name="NAME" x="62.865" y="-5.08" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="62.865" y="9.525" size="1.778" layer="96" rot="R90"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -1042,7 +1138,7 @@ high speed (Philips)</description>
 <pinref part="K4" gate="2" pin="O"/>
 <wire x1="121.92" y1="60.96" x2="134.62" y2="60.96" width="0.1524" layer="91"/>
 <junction x="43.18" y="60.96"/>
-<pinref part="GND" gate="1" pin="P"/>
+<pinref part="VEE_SERVO" gate="1" pin="P"/>
 </segment>
 </net>
 <net name="N$6" class="0">
@@ -1210,17 +1306,14 @@ high speed (Philips)</description>
 <pinref part="CON1" gate="G$1" pin="15"/>
 <pinref part="GND1" gate="1" pin="GNDA"/>
 <wire x1="-83.82" y1="71.12" x2="-83.82" y2="33.02" width="0.1524" layer="91"/>
-</segment>
-<segment>
 <pinref part="CON1" gate="G$1" pin="7"/>
 <pinref part="PTT_COPILOT_GND" gate="1" pin="P"/>
 <wire x1="-78.74" y1="73.66" x2="-55.88" y2="73.66" width="0.1524" layer="91"/>
-<wire x1="-55.88" y1="73.66" x2="-55.88" y2="124.46" width="0.1524" layer="91"/>
-<pinref part="GND2" gate="1" pin="GNDA"/>
-<wire x1="-55.88" y1="124.46" x2="-55.88" y2="127" width="0.1524" layer="91"/>
-<wire x1="-55.88" y1="124.46" x2="-48.26" y2="124.46" width="0.1524" layer="91"/>
-<wire x1="-55.88" y1="73.66" x2="-55.88" y2="43.18" width="0.1524" layer="91"/>
-<wire x1="-55.88" y1="43.18" x2="-33.02" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="-55.88" y1="73.66" x2="-55.88" y2="127" width="0.1524" layer="91"/>
+<wire x1="-83.82" y1="71.12" x2="-81.28" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="-81.28" y1="73.66" x2="-78.74" y2="73.66" width="0.1524" layer="91"/>
+<junction x="-83.82" y="71.12"/>
+<junction x="-78.74" y="73.66"/>
 </segment>
 <segment>
 <pinref part="CON2" gate="G$1" pin="9"/>
@@ -1352,6 +1445,14 @@ high speed (Philips)</description>
 <wire x1="12.7" y1="144.78" x2="55.88" y2="144.78" width="0.1524" layer="91"/>
 <wire x1="55.88" y1="144.78" x2="55.88" y2="53.34" width="0.1524" layer="91"/>
 <wire x1="55.88" y1="53.34" x2="66.04" y2="53.34" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$28" class="0">
+<segment>
+<pinref part="CON1" gate="G$1" pin="6"/>
+<wire x1="-33.02" y1="43.18" x2="-48.26" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="-48.26" y1="43.18" x2="-48.26" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="-48.26" y1="78.74" x2="-78.74" y2="78.74" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>
